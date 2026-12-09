@@ -2,14 +2,14 @@
 
 > 🇮🇹 **Italiano** — la versione in **inglese** è più avanti in questa pagina: [English ⬇](#sdomotica-for-f460)
 
-![Supports aarch64 Architecture][aarch64-shield] ![Home Assistant][ha-shield] ![License][license-shield]
+![Supports amd64 Architecture][amd64-shield] ![Home Assistant][ha-shield] ![License][license-shield]
 
 > **MyHome SCS, la domotica filare BTicino, dentro Home Assistant.**
 > Sdomotica porta in Home Assistant gli impianti **MyHome** su bus **SCS**: luci, tapparelle, termoregolazione, scenari ed energia. Due strade, la stessa dashboard: **F460 via cloud Home + Control** (questo add-on) oppure **F461 via protocollo OpenWebNet**, in locale.
 
 > ℹ️ **Questo add-on integra il server F460.** L'integrazione locale con il protocollo SCS **non è disponibile sull'F460**: per quella serve un **F461** con l'add-on Sdomotica per SCS.
 
-![Server BTicino F460](images/f460.png)
+![Server BTicino F460](http://www.sdomotica.com/gateway2/f460.png)
 
 ---
 
