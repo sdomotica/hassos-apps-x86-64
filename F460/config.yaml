@@ -1,5 +1,5 @@
 name: "F460 BTicino"
-version: "2024.12.1"
+version: "2026.12.1"
 slug: "sdomoticaf460"
 arch:
   - amd64
